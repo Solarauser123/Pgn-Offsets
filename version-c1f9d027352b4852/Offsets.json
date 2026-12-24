@@ -1,0 +1,1715 @@
+{
+    "Source": "PigeonDumper",
+    "Roblox Version": "version-c1f9d027352b4852",
+    "Dumped With": "PigeonDumper",
+    "Dumped At": "21:25 23/12/2026",
+    "Time To Dump": "12.89s",
+    "Total Offsets": 635,
+    "Verified": 173,
+    "Derived": 101,
+    "Unverified": 347,
+    "Incorrect": 0,
+    "Stub": 14,
+    "Offsets": {
+        "AnimationTrack": {
+            "Animation": 160,
+            "Animator": 248,
+            "IsPlaying": 205,
+            "Looped": 205,
+            "Speed": 188,
+            "TimePosition": 128
+        },
+        "Animator": {
+            "ActiveAnimations": 2368
+        },
+        "Atmosphere": {
+            "Color": 8,
+            "Decay": 20,
+            "Density": 120,
+            "Glare": 124,
+            "Haze": 128,
+            "Offset": 132
+        },
+        "Attachment": {
+            "Position": 172
+        },
+        "Attribute": {
+            "Key": 0,
+            "Size": 88,
+            "ToNext": 0,
+            "ToNextAlt": 0,
+            "ToValue": 24,
+            "ToValueAlt": 24,
+            "Value": 24
+        },
+        "AttributesMap": {
+            "Attributes": 16,
+            "Length": 0
+        },
+        "BasePart": {
+            "CastShadow": 288,
+            "ClusterNode": 384,
+            "Color3": 284,
+            "LocalTransparencyModifier": 160,
+            "Locked": 209,
+            "Massless": 290,
+            "Primitive": 376,
+            "Reflectance": 244,
+            "Shape": 440,
+            "Transparency": 280
+        },
+        "Beam": {
+            "Attachment0": 272,
+            "Attachment1": 288,
+            "Brightness": 360,
+            "CurveSize0": 300,
+            "CurveSize1": 304,
+            "LightEmission": 372,
+            "LightInfluence": 376,
+            "Texture": 280,
+            "TextureLength": 388,
+            "TextureSpeed": 396,
+            "Width0": 336,
+            "Width1": 340,
+            "ZOffset": 408
+        },
+        "BloomEffect": {
+            "Enabled": 160,
+            "Intensity": 160,
+            "Size": 164,
+            "Threshold": 168
+        },
+        "BlurEffect": {
+            "Enabled": 160,
+            "Size": 160
+        },
+        "ByteCode": {
+            "Pointer": 24,
+            "Size": 40
+        },
+        "CachedItem": {
+            "FileMeshData": 72
+        },
+        "Camera": {
+            "CFrame": 192,
+            "CameraSubject": 176,
+            "CameraType": 288,
+            "FieldOfView": 296,
+            "Focus": 276,
+            "ImagePlaneDepth": 724,
+            "Position": 228,
+            "Rotation": 192,
+            "Viewport": 644,
+            "ViewportInt16": 644,
+            "ViewportSize": 708
+        },
+        "CharacterMesh": {
+            "BaseTextureId": 176,
+            "BodyPart": 304,
+            "MeshId": 224,
+            "OverlayTextureId": 272
+        },
+        "ClickDetector": {
+            "MaxActivationDistance": 144,
+            "MouseIcon": 104
+        },
+        "Closure": {
+            "isC": 4,
+            "proto": 16
+        },
+        "Clothing": {
+            "Color3": 272,
+            "Template": 232
+        },
+        "ColorCorrectionEffect": {
+            "Brightness": 220,
+            "Contrast": 228,
+            "Enabled": 160,
+            "Saturation": 232,
+            "TintColor": 216
+        },
+        "ColorGradingEffect": {
+            "Enabled": 160,
+            "TonemapperPreset": 160
+        },
+        "DataModel": {
+            "CreatorId": 408,
+            "GameId": 416,
+            "GameLoaded": 1512,
+            "JobId": 264,
+            "PlaceId": 424,
+            "PlaceVersion": 452,
+            "PrimitiveCount": 1120,
+            "ServerIP": 1488,
+            "ToRenderView1": 480,
+            "ToRenderView2": 8,
+            "ToRenderView3": 40,
+            "Workspace": 360
+        },
+        "Decal": {
+            "Transparency": 632
+        },
+        "DepthOfFieldEffect": {
+            "Enabled": 152,
+            "FarIntensity": 152,
+            "FocusDistance": 156,
+            "InFocusRadius": 160,
+            "NearIntensity": 164
+        },
+        "DeviceD3D11Gfx": {
+            "ContextObj": 496,
+            "ContextObjDrawSlot": 27,
+            "ContextObjToContext": 24,
+            "ContextObjVTableRva": 123415800,
+            "ContextPtr": 416,
+            "DevicePtr": 408,
+            "SwapChainDevice": 216,
+            "SwapChainPtr": 128,
+            "VTableRva": 123414608
+        },
+        "DragDetector": {
+            "ActivatedCursorIcon": 768,
+            "CursorIcon": 384,
+            "MaxActivationDistance": 144,
+            "MaxDragAngle": 424,
+            "MaxDragTranslation": 372,
+            "MaxForce": 428,
+            "MaxTorque": 432,
+            "MinDragAngle": 436,
+            "MinDragTranslation": 384,
+            "ReferenceInstance": 168,
+            "Responsiveness": 448
+        },
+        "FFlagList": {
+            "BucketMask": 48,
+            "Buckets": 24,
+            "NodeName": 16,
+            "NodeNameLen": 32,
+            "NodeToFlag": 48,
+            "Pointer": 145767128,
+            "ToFlag": 48,
+            "ToValue": 32
+        },
+        "FakeDataModel": {
+            "Pointer": 155243888,
+            "RealDataModel": 504
+        },
+        "FastCluster": {
+            "BindingSubobject": 168,
+            "EntityBegin": 72,
+            "EntityEnd": 80,
+            "MaterialColor": 36,
+            "MaterialFillMode": 17,
+            "MaterialFlags": 32,
+            "MaterialMatFlags": 24,
+            "MaterialParam": 28,
+            "MaterialStride": 136,
+            "Subobject": 144,
+            "TechniqueBegin": 0,
+            "TechniqueEnd": 8,
+            "VTableRva": 123827288,
+            "VTableRvaSub": 123827608
+        },
+        "FastClusterBinding": {
+            "Cluster": 96,
+            "Owner": 16,
+            "VTableRva": 123831264
+        },
+        "FastClusterEntity": {
+            "AlphaByte": 20,
+            "BBoxMaxX": 164,
+            "BBoxMaxY": 168,
+            "BBoxMaxZ": 172,
+            "BBoxMinX": 152,
+            "BBoxMinY": 156,
+            "BBoxMinZ": 160,
+            "ContextPtr": 8,
+            "DecalMaterialPtr": 72,
+            "MaterialPtr": 32,
+            "MeshVTableRva": 123416664,
+            "PrimitiveIndexArrayPtr": 128,
+            "RenderQueueId": 16,
+            "TechniqueArrayPtr": 112,
+            "VTableRva": 123831488
+        },
+        "FileMeshData": {
+            "AABBMax": 420,
+            "AABBMin": 408,
+            "AabbMax": 420,
+            "AabbMin": 408,
+            "FaceStride": 12,
+            "Faces": 72,
+            "FacesEnd": 80,
+            "VertexStride": 32,
+            "Vertices": 24,
+            "VerticesEnd": 32
+        },
+        "Functions": {
+            "Clone": 22290352,
+            "Destroy": 22290384,
+            "FindPartOnRay": 11047136,
+            "FindPartOnRayWithIgnoreList": 11047264,
+            "FindPartOnRayWithWhitelist": 11047408,
+            "FireServer": 10514096,
+            "Print": 31094368,
+            "Raycast": 11011760,
+            "SetParent": 10988496,
+            "SetParentInternal": 31430016,
+            "Shapecast": 11017936
+        },
+        "GCObject": {
+            "FIXEDBIT": 3,
+            "marked": 1,
+            "memcat": 2,
+            "tt": 0
+        },
+        "GeometryD3D11": {
+            "VTableRva": 123416664
+        },
+        "GuiBase2D": {
+            "AbsolutePosition": 244,
+            "AbsoluteRotation": 208,
+            "AbsoluteSize": 252
+        },
+        "GuiObject": {
+            "Active": 648,
+            "AnchorPoint": 752,
+            "AutomaticSize": 760,
+            "BackgroundColor3": 728,
+            "BackgroundTransparency": 764,
+            "BorderColor3": 740,
+            "BorderMode": 768,
+            "BorderSizePixel": 772,
+            "ClipsDescendants": 632,
+            "GuiState": 784,
+            "Image": 1648,
+            "Interactable": 835,
+            "LayoutOrder": 788,
+            "Position": 680,
+            "RichText": 2853,
+            "Rotation": 812,
+            "ScreenGui_Enabled": 412,
+            "Selectable": 640,
+            "SelectionOrder": 816,
+            "Size": 712,
+            "SizeConstraint": 824,
+            "Text": 2000,
+            "TextColor3": 2792,
+            "Visible": 837,
+            "ZIndex": 828
+        },
+        "Humanoid": {
+            "AutoJumpEnabled": 460,
+            "AutoRotate": 461,
+            "AutomaticScalingEnabled": 462,
+            "BreakJointsOnDeath": 464,
+            "CameraOffset": 272,
+            "DisplayDistanceType": 372,
+            "DisplayName": 168,
+            "EvaluateStateMachine": 465,
+            "FloorMaterial": 376,
+            "Health": 388,
+            "HealthDisplayDistance": 380,
+            "HealthDisplayType": 384,
+            "HipHeight": 392,
+            "HumanoidRootPart": 1120,
+            "HumanoidState": 2216,
+            "HumanoidStateID": 32,
+            "IsWalking": 2622,
+            "Jump": 468,
+            "JumpHeight": 408,
+            "JumpPower": 412,
+            "MaxHealth": 416,
+            "MaxSlopeAngle": 420,
+            "MoveDirection": 308,
+            "MoveToPart": 256,
+            "MoveToPoint": 344,
+            "NameDisplayDistance": 424,
+            "NameOcclusion": 428,
+            "PlatformStand": 469,
+            "RequiresNeck": 470,
+            "RigType": 440,
+            "SeatPart": 264,
+            "Sit": 471,
+            "TargetPoint": 320,
+            "UseJumpPower": 473,
+            "WalkSpeed": 456,
+            "WalkSpeedCheck": 924,
+            "WalkTimer": 1000,
+            "WalkToPoint": 344,
+            "Walkspeed": 456,
+            "WalkspeedCheck": 924
+        },
+        "InputObject": {
+            "MousePosition": 188
+        },
+        "Instance": {
+            "AttributeContainer": 56,
+            "AttributeList": 16,
+            "AttributeToNext": 0,
+            "AttributeToValue": 24,
+            "ChildrenEnd": 8,
+            "ChildrenStart": 112,
+            "ChildrenStride": 16,
+            "ClassBase": 440,
+            "ClassDescriptor": 24,
+            "ClassName": 8,
+            "ComponentMap": 56,
+            "Name": 0,
+            "NameContainer": 104,
+            "Parent": 96,
+            "This": 8
+        },
+        "InstancedBinding": {
+            "Entity": 112,
+            "Part": 16,
+            "SpecialMeshVTableRva": 123822352,
+            "VTableRva": 123822672
+        },
+        "InstancedEntity": {
+            "Bindings": 208,
+            "BindingsEnd": 216,
+            "MeshResource": 152,
+            "VTableRva": 123821928
+        },
+        "IntValue": {
+            "Value": 160
+        },
+        "LRUHolder": {
+            "MemEnforcedLRUCache": 32
+        },
+        "LRUNode": {
+            "AssetID": 16,
+            "CachedItem": 64,
+            "Next": 0
+        },
+        "Legacy": {
+            "FakeDataModelPointer": 155243888,
+            "VisualEnginePointer": 149452920
+        },
+        "Lighting": {
+            "Ambient": 184,
+            "Atmosphere": 464,
+            "Brightness": 260,
+            "ClockTime": 176,
+            "ColorShift_Bottom": 208,
+            "ColorShift_Top": 196,
+            "EnvironmentDiffuseScale": 264,
+            "EnvironmentSpecularScale": 268,
+            "ExposureCompensation": 272,
+            "FogColor": 220,
+            "FogEnd": 280,
+            "FogStart": 284,
+            "GeographicLatitude": 288,
+            "GlobalShadows": 308,
+            "GradientBottom": 384,
+            "GradientTop": 320,
+            "LightColor": 332,
+            "LightDirection": 344,
+            "MoonPosition": 360,
+            "OutdoorAmbient": 232,
+            "ShadowSoftness": 300,
+            "Sky": 440,
+            "Source": 280,
+            "SunPosition": 344
+        },
+        "LightingParameters": {
+            "GeographicLatitude": 288,
+            "LightColor": 332,
+            "LightDirection": 344,
+            "SkyAmbient": 336,
+            "SkyAmbient2": 292,
+            "Source": 280,
+            "TrueMoonPosition": 360,
+            "TrueSunPosition": 344
+        },
+        "LocalScript": {
+            "ByteCode": 376,
+            "Bytecode": 376,
+            "GUID": 184,
+            "Hash": 392
+        },
+        "LuaVM": {
+            "SetGC": 8,
+            "collectgarbage": 35267328
+        },
+        "Luau": {
+            "BoolType": 1,
+            "NodeKey": 16,
+            "NodeKeyTag": 28,
+            "NodeSize": 32,
+            "NumberType": 3,
+            "StringType": 5,
+            "TStringData": 24,
+            "TStringHash": 16,
+            "TStringLen": 20,
+            "TStringTag": 0,
+            "TValueTag": 12,
+            "TableLsizenode": 4,
+            "TableNode": 32,
+            "TableTag": 0,
+            "TableType": 6
+        },
+        "MaterialColors": {
+            "Asphalt": 48,
+            "Basalt": 39,
+            "Brick": 15,
+            "Cobblestone": 51,
+            "Concrete": 12,
+            "CrackedLava": 45,
+            "Glacier": 27,
+            "Grass": 6,
+            "Ground": 42,
+            "Ice": 54,
+            "LeafyGrass": 57,
+            "Limestone": 63,
+            "Mud": 36,
+            "Pavement": 66,
+            "Rock": 24,
+            "Salt": 60,
+            "Sand": 18,
+            "Sandstone": 33,
+            "Slate": 9,
+            "Snow": 30,
+            "WoodPlanks": 21
+        },
+        "MaterialLayer": {
+            "ColorData": 36,
+            "FillModeByte": 17,
+            "Flags2": 32,
+            "MatFlags": 24,
+            "Param": 28,
+            "Stride": 136
+        },
+        "MemEnforcedLRUCache": {
+            "Head": 8
+        },
+        "MeshContentProvider": {
+            "LRUHolder": 192
+        },
+        "MeshPart": {
+            "MeshContent": 784,
+            "MeshId": 784,
+            "Texture": 832,
+            "TextureId": 832
+        },
+        "MeshResource": {
+            "RangeStride": 40,
+            "Ranges": 208,
+            "VTableRva": 123811400
+        },
+        "Misc": {
+            "Adornee": 168,
+            "AnimationId": 128,
+            "StringLength": 16,
+            "Value": 160
+        },
+        "Model": {
+            "PrimaryPart": 600,
+            "Scale": 324
+        },
+        "ModuleScript": {
+            "ByteCode": 288,
+            "Bytecode": 288,
+            "GUID": 184,
+            "Hash": 224,
+            "IsCoreScript": 0
+        },
+        "MouseService": {
+            "InputObject": 232,
+            "InputObject2": 216,
+            "MousePosition": 188,
+            "SensitivityPointer": 70987920
+        },
+        "NumberValue": {
+            "Value": 160
+        },
+        "ParticleEmitter": {
+            "Acceleration": 1256,
+            "Brightness": 1348,
+            "Drag": 1352,
+            "Lifetime": 1292,
+            "LightEmission": 1376,
+            "LightInfluence": 1380,
+            "Rate": 1392,
+            "RotSpeed": 1300,
+            "Rotation": 1308,
+            "Speed": 1316,
+            "SpreadAngle": 1324,
+            "Texture": 1160,
+            "TimeScale": 1412,
+            "VelocityInheritance": 1416,
+            "ZOffset": 1420
+        },
+        "Player": {
+            "AccountAge": 916,
+            "CameraMode": 936,
+            "Character": 720,
+            "Country": 256,
+            "DisplayName": 288,
+            "HealthDisplayDistance": 976,
+            "LocalPlayer": 280,
+            "LocaleId": 1936,
+            "MaxZoomDistance": 928,
+            "MinZoomDistance": 932,
+            "ModelInstance": 720,
+            "Mouse": 5008,
+            "NameDisplayDistance": 992,
+            "Team": 248,
+            "TeamColor": 1004,
+            "UserId": 840
+        },
+        "PlayerConfigurer": {
+            "Pointer": 0
+        },
+        "PlayerMouse": {
+            "Icon": 160,
+            "Workspace": 312
+        },
+        "Players": {
+            "LocalPlayer": 280
+        },
+        "Primitive": {
+            "AssemblyAngularVelocity": 236,
+            "AssemblyLinearVelocity": 224,
+            "CFrame": 176,
+            "Flags": 446,
+            "Material": 598,
+            "Orientation": 176,
+            "Owner": 544,
+            "Position": 212,
+            "PrimitiveFlags": 438,
+            "Rotation": 176,
+            "Size": 452,
+            "Validate": 6
+        },
+        "PrimitiveFlags": {
+            "Anchored": 1,
+            "CanCollide": 2,
+            "CanQuery": 8,
+            "CanTouch": 4
+        },
+        "Proto": {
+            "source": 80
+        },
+        "ProximityPrompt": {
+            "ActionText": 104,
+            "Enabled": 254,
+            "GamepadKeyCode": 228,
+            "HoldDuration": 232,
+            "KeyCode": 300,
+            "KeyboardKeyCode": 236,
+            "MaxActivationDistance": 240,
+            "ObjectText": 104,
+            "RequiresLineOfSight": 255
+        },
+        "Raycast": {
+            "RaycastBoundDesc": 145561136,
+            "RaycastBoundFn": 176,
+            "RaycastBoundFnRva": 11011760,
+            "RaycastDescriptorRva": 145561136
+        },
+        "RenderJob": {
+            "FakeDataModel": 56,
+            "RealDataModel": 496,
+            "RenderView": 480
+        },
+        "RenderView": {
+            "DeviceD3D11": 16,
+            "LightingValid": 632,
+            "SkyValid": 653,
+            "SkyboxValid": 653,
+            "VisualEngine": 32
+        },
+        "RunService": {
+            "HeartbeatFPS": 184,
+            "HeartbeatTask": 216
+        },
+        "Script": {
+            "ByteCode": 824,
+            "Bytecode": 824,
+            "GUID": 184,
+            "Hash": 392
+        },
+        "ScriptContext": {
+            "RequireBypass": 0
+        },
+        "Seat": {
+            "Occupant": 424
+        },
+        "Sky": {
+            "DrawAdv": 31452384,
+            "DrawCube": 68609504,
+            "MoonAngularSize": 556,
+            "MoonTextureId": 160,
+            "ShaderSetup": 70383344,
+            "SkyboxBk": 208,
+            "SkyboxDn": 256,
+            "SkyboxFt": 304,
+            "SkyboxLf": 352,
+            "SkyboxOrientation": 552,
+            "SkyboxRt": 400,
+            "SkyboxUp": 448,
+            "StarCount": 560,
+            "SunAngularSize": 564,
+            "SunTextureId": 496
+        },
+        "Sound": {
+            "IsPlaying": 280,
+            "Looped": 277,
+            "PlaybackSpeed": 252,
+            "RollOffMaxDistance": 256,
+            "RollOffMinDistance": 260,
+            "SoundGroup": 216,
+            "SoundId": 160,
+            "Volume": 272
+        },
+        "SpawnLocation": {
+            "AllowTeamChangeOnTouch": 456,
+            "Enabled": 185,
+            "Neutral": 458
+        },
+        "SpecialMesh": {
+            "MeshId": 784,
+            "Offset": 96,
+            "Scale": 172,
+            "TextureId": 144
+        },
+        "StatsItem": {
+            "Value": 152
+        },
+        "SunRaysEffect": {
+            "Enabled": 160,
+            "Intensity": 160,
+            "Spread": 164
+        },
+        "SurfaceAppearance": {
+            "AlphaMode": 472,
+            "Color": 156,
+            "ColorMap": 184,
+            "EmissiveMaskContent": 208,
+            "EmissiveStrength": 476,
+            "EmissiveTint": 468,
+            "MetalnessMap": 976,
+            "NormalMap": 328,
+            "RoughnessMap": 376
+        },
+        "TString": {
+            "data": 24,
+            "hash": 16,
+            "len": 20
+        },
+        "TaskScheduler": {
+            "JobEnd": 208,
+            "JobName": 24,
+            "JobStart": 200,
+            "MaxFPS": 176,
+            "MaxFps": 176,
+            "Pointer": 154786280
+        },
+        "Team": {
+            "BrickColor": 1004,
+            "TeamColor": 96
+        },
+        "TechniqueArray": {
+            "BeginOffset": 0,
+            "EndOffset": 8,
+            "EntryStride": 136
+        },
+        "Terrain": {
+            "GrassLength": 536,
+            "MaterialColors": 1536,
+            "WaterColor": 528,
+            "WaterReflectance": 544,
+            "WaterTransparency": 548,
+            "WaterWaveSize": 552,
+            "WaterWaveSpeed": 556
+        },
+        "TextButton": {
+            "AutoButtonColor": 668,
+            "ContentText": 8,
+            "Font": 2624,
+            "LineHeight": 2816,
+            "LocalizedText": 608,
+            "MaxVisibleGraphemes": 2820,
+            "Modal": 1709,
+            "RichText": 2853,
+            "Selected": 670,
+            "Text": 2616,
+            "TextColor3": 2792,
+            "TextDirection": 2824,
+            "TextScaled": 2855,
+            "TextSize": 2828,
+            "TextStrokeColor3": 2804,
+            "TextStrokeTransparency": 2832,
+            "TextTransparency": 2836,
+            "TextTruncate": 2840,
+            "TextWrapped": 2856,
+            "TextXAlignment": 2844,
+            "TextYAlignment": 2848
+        },
+        "TextLabel": {
+            "ContentText": 8,
+            "Font": 2624,
+            "LineHeight": 2816,
+            "LocalizedText": 608,
+            "MaxVisibleGraphemes": 2820,
+            "RichText": 2853,
+            "Text": 2616,
+            "TextColor3": 2792,
+            "TextDirection": 2824,
+            "TextScaled": 2855,
+            "TextSize": 2828,
+            "TextStrokeColor3": 2804,
+            "TextStrokeTransparency": 2832,
+            "TextTransparency": 2836,
+            "TextTruncate": 2840,
+            "TextWrapped": 2856,
+            "TextXAlignment": 2844,
+            "TextYAlignment": 2848
+        },
+        "Textures": {
+            "Decal_Texture": 456,
+            "Texture_Texture": 456
+        },
+        "Tool": {
+            "CanBeDropped": 1200,
+            "Enabled": 1201,
+            "Grip": 1152,
+            "GripForward": 1152,
+            "GripPos": 1120,
+            "GripRight": 1124,
+            "GripUp": 1127,
+            "ManualActivationOnly": 1202,
+            "RequiresHandle": 1203,
+            "TextureId": 96,
+            "Tooltip": 1128
+        },
+        "UnionOperation": {
+            "AssetId": 768
+        },
+        "UserInputService": {
+            "WindowInputState": 656
+        },
+        "Value": {
+            "Value": 160
+        },
+        "VehicleSeat": {
+            "MaxSpeed": 520,
+            "Occupant": 424,
+            "SteerFloat": 524,
+            "ThrottleFloat": 528,
+            "Torque": 532,
+            "TurnSpeed": 536
+        },
+        "VisualEngine": {
+            "Dimensions": 2832,
+            "FakeDataModel": 2800,
+            "Pointer": 149452920,
+            "RenderView": 3152,
+            "ViewMatrix": 432
+        },
+        "Weld": {
+            "Part0": 128,
+            "Part1": 128
+        },
+        "WeldConstraint": {
+            "Part0": 168,
+            "Part1": 184
+        },
+        "WindowInputState": {
+            "CapsLock": 64,
+            "CurrentTextBox": 72
+        },
+        "Workspace": {
+            "CurrentCamera": 1232,
+            "DistributedGameTime": 176,
+            "ReadOnlyGravity": 2600,
+            "World": 1072
+        },
+        "World": {
+            "FallenPartsDestroyHeight": 652,
+            "Gravity": 664,
+            "Primitives": 800,
+            "WorldSteps": 2296,
+            "worldStepsPerSec": 2296
+        },
+        "WorldRoot": {
+            "RaycastBoundDesc": 145561136,
+            "RaycastBoundFn": 176,
+            "RaycastBoundFnRva": 11011760,
+            "RaycastDescriptorRva": 145561136
+        },
+        "global_State": {
+            "mainthread": 1032
+        },
+        "lua_Page": {
+            "blockSize": 36,
+            "data": 64,
+            "listnext": 8,
+            "pageSize": 32
+        },
+        "lua_State": {
+            "base": 80,
+            "ci": 128,
+            "global": 120,
+            "top": 72
+        },
+        "skyesp": {
+            "SkyEntry": 632,
+            "SkyLoaded": 653,
+            "VisualEngineToRenderView": 3152
+        }
+    },
+    "Status": {
+        "AnimationTrack": {
+            "Animation": "unverified",
+            "Animator": "verified",
+            "IsPlaying": "unverified",
+            "Looped": "unverified",
+            "Speed": "verified",
+            "TimePosition": "unverified"
+        },
+        "Animator": {
+            "ActiveAnimations": "unverified"
+        },
+        "Atmosphere": {
+            "Color": "unverified",
+            "Decay": "unverified",
+            "Density": "derived",
+            "Glare": "unverified",
+            "Haze": "unverified",
+            "Offset": "derived"
+        },
+        "Attachment": {
+            "Position": "derived"
+        },
+        "Attribute": {
+            "Key": "stub",
+            "Size": "unverified",
+            "ToNext": "stub",
+            "ToNextAlt": "stub",
+            "ToValue": "unverified",
+            "ToValueAlt": "unverified",
+            "Value": "unverified"
+        },
+        "AttributesMap": {
+            "Attributes": "unverified",
+            "Length": "stub"
+        },
+        "BasePart": {
+            "CastShadow": "derived",
+            "ClusterNode": "verified",
+            "Color3": "verified",
+            "LocalTransparencyModifier": "derived",
+            "Locked": "derived",
+            "Massless": "derived",
+            "Primitive": "verified",
+            "Reflectance": "derived",
+            "Shape": "derived",
+            "Transparency": "verified"
+        },
+        "Beam": {
+            "Attachment0": "unverified",
+            "Attachment1": "unverified",
+            "Brightness": "unverified",
+            "CurveSize0": "unverified",
+            "CurveSize1": "unverified",
+            "LightEmission": "unverified",
+            "LightInfluence": "unverified",
+            "Texture": "unverified",
+            "TextureLength": "unverified",
+            "TextureSpeed": "unverified",
+            "Width0": "unverified",
+            "Width1": "unverified",
+            "ZOffset": "unverified"
+        },
+        "BloomEffect": {
+            "Enabled": "unverified",
+            "Intensity": "unverified",
+            "Size": "unverified",
+            "Threshold": "unverified"
+        },
+        "BlurEffect": {
+            "Enabled": "unverified",
+            "Size": "unverified"
+        },
+        "ByteCode": {
+            "Pointer": "unverified",
+            "Size": "unverified"
+        },
+        "CachedItem": {
+            "FileMeshData": "unverified"
+        },
+        "Camera": {
+            "CFrame": "verified",
+            "CameraSubject": "verified",
+            "CameraType": "verified",
+            "FieldOfView": "verified",
+            "Focus": "verified",
+            "ImagePlaneDepth": "verified",
+            "Position": "verified",
+            "Rotation": "verified",
+            "Viewport": "verified",
+            "ViewportInt16": "verified",
+            "ViewportSize": "verified"
+        },
+        "CharacterMesh": {
+            "BaseTextureId": "derived",
+            "BodyPart": "verified",
+            "MeshId": "verified",
+            "OverlayTextureId": "derived"
+        },
+        "ClickDetector": {
+            "MaxActivationDistance": "unverified",
+            "MouseIcon": "derived"
+        },
+        "Closure": {
+            "isC": "unverified",
+            "proto": "unverified"
+        },
+        "Clothing": {
+            "Color3": "unverified",
+            "Template": "verified"
+        },
+        "ColorCorrectionEffect": {
+            "Brightness": "unverified",
+            "Contrast": "unverified",
+            "Enabled": "unverified",
+            "Saturation": "unverified",
+            "TintColor": "unverified"
+        },
+        "ColorGradingEffect": {
+            "Enabled": "unverified",
+            "TonemapperPreset": "unverified"
+        },
+        "DataModel": {
+            "CreatorId": "verified",
+            "GameId": "verified",
+            "GameLoaded": "derived",
+            "JobId": "verified",
+            "PlaceId": "verified",
+            "PlaceVersion": "verified",
+            "PrimitiveCount": "derived",
+            "ServerIP": "verified",
+            "ToRenderView1": "verified",
+            "ToRenderView2": "verified",
+            "ToRenderView3": "derived",
+            "Workspace": "verified"
+        },
+        "Decal": {
+            "Transparency": "derived"
+        },
+        "DepthOfFieldEffect": {
+            "Enabled": "unverified",
+            "FarIntensity": "unverified",
+            "FocusDistance": "unverified",
+            "InFocusRadius": "unverified",
+            "NearIntensity": "unverified"
+        },
+        "DeviceD3D11Gfx": {
+            "ContextObj": "unverified",
+            "ContextObjDrawSlot": "unverified",
+            "ContextObjToContext": "unverified",
+            "ContextObjVTableRva": "unverified",
+            "ContextPtr": "unverified",
+            "DevicePtr": "unverified",
+            "SwapChainDevice": "unverified",
+            "SwapChainPtr": "unverified",
+            "VTableRva": "unverified"
+        },
+        "DragDetector": {
+            "ActivatedCursorIcon": "unverified",
+            "CursorIcon": "derived",
+            "MaxActivationDistance": "unverified",
+            "MaxDragAngle": "unverified",
+            "MaxDragTranslation": "unverified",
+            "MaxForce": "unverified",
+            "MaxTorque": "unverified",
+            "MinDragAngle": "unverified",
+            "MinDragTranslation": "unverified",
+            "ReferenceInstance": "unverified",
+            "Responsiveness": "unverified"
+        },
+        "FFlagList": {
+            "BucketMask": "unverified",
+            "Buckets": "unverified",
+            "NodeName": "unverified",
+            "NodeNameLen": "unverified",
+            "NodeToFlag": "unverified",
+            "Pointer": "unverified",
+            "ToFlag": "unverified",
+            "ToValue": "unverified"
+        },
+        "FakeDataModel": {
+            "Pointer": "verified",
+            "RealDataModel": "verified"
+        },
+        "FastCluster": {
+            "BindingSubobject": "unverified",
+            "EntityBegin": "unverified",
+            "EntityEnd": "unverified",
+            "MaterialColor": "unverified",
+            "MaterialFillMode": "unverified",
+            "MaterialFlags": "unverified",
+            "MaterialMatFlags": "unverified",
+            "MaterialParam": "unverified",
+            "MaterialStride": "unverified",
+            "Subobject": "unverified",
+            "TechniqueBegin": "stub",
+            "TechniqueEnd": "unverified",
+            "VTableRva": "unverified",
+            "VTableRvaSub": "unverified"
+        },
+        "FastClusterBinding": {
+            "Cluster": "unverified",
+            "Owner": "unverified",
+            "VTableRva": "unverified"
+        },
+        "FastClusterEntity": {
+            "AlphaByte": "unverified",
+            "BBoxMaxX": "unverified",
+            "BBoxMaxY": "unverified",
+            "BBoxMaxZ": "unverified",
+            "BBoxMinX": "unverified",
+            "BBoxMinY": "unverified",
+            "BBoxMinZ": "unverified",
+            "ContextPtr": "unverified",
+            "DecalMaterialPtr": "unverified",
+            "MaterialPtr": "unverified",
+            "MeshVTableRva": "unverified",
+            "PrimitiveIndexArrayPtr": "unverified",
+            "RenderQueueId": "unverified",
+            "TechniqueArrayPtr": "unverified",
+            "VTableRva": "unverified"
+        },
+        "FileMeshData": {
+            "AABBMax": "unverified",
+            "AABBMin": "unverified",
+            "AabbMax": "unverified",
+            "AabbMin": "unverified",
+            "FaceStride": "unverified",
+            "Faces": "unverified",
+            "FacesEnd": "unverified",
+            "VertexStride": "unverified",
+            "Vertices": "unverified",
+            "VerticesEnd": "unverified"
+        },
+        "Functions": {
+            "Clone": "verified",
+            "Destroy": "verified",
+            "FindPartOnRay": "verified",
+            "FindPartOnRayWithIgnoreList": "verified",
+            "FindPartOnRayWithWhitelist": "verified",
+            "FireServer": "verified",
+            "Print": "verified",
+            "Raycast": "verified",
+            "SetParent": "verified",
+            "SetParentInternal": "verified",
+            "Shapecast": "verified"
+        },
+        "GCObject": {
+            "FIXEDBIT": "unverified",
+            "marked": "unverified",
+            "memcat": "unverified",
+            "tt": "stub"
+        },
+        "GeometryD3D11": {
+            "VTableRva": "unverified"
+        },
+        "GuiBase2D": {
+            "AbsolutePosition": "verified",
+            "AbsoluteRotation": "verified",
+            "AbsoluteSize": "verified"
+        },
+        "GuiObject": {
+            "Active": "derived",
+            "AnchorPoint": "derived",
+            "AutomaticSize": "derived",
+            "BackgroundColor3": "derived",
+            "BackgroundTransparency": "derived",
+            "BorderColor3": "derived",
+            "BorderMode": "derived",
+            "BorderSizePixel": "derived",
+            "ClipsDescendants": "derived",
+            "GuiState": "derived",
+            "Image": "verified",
+            "Interactable": "derived",
+            "LayoutOrder": "derived",
+            "Position": "derived",
+            "RichText": "verified",
+            "Rotation": "derived",
+            "ScreenGui_Enabled": "verified",
+            "Selectable": "derived",
+            "SelectionOrder": "derived",
+            "Size": "derived",
+            "SizeConstraint": "derived",
+            "Text": "verified",
+            "TextColor3": "unverified",
+            "Visible": "derived",
+            "ZIndex": "derived"
+        },
+        "Humanoid": {
+            "AutoJumpEnabled": "verified",
+            "AutoRotate": "verified",
+            "AutomaticScalingEnabled": "verified",
+            "BreakJointsOnDeath": "verified",
+            "CameraOffset": "verified",
+            "DisplayDistanceType": "verified",
+            "DisplayName": "verified",
+            "EvaluateStateMachine": "verified",
+            "FloorMaterial": "verified",
+            "Health": "verified",
+            "HealthDisplayDistance": "verified",
+            "HealthDisplayType": "verified",
+            "HipHeight": "verified",
+            "HumanoidRootPart": "verified",
+            "HumanoidState": "verified",
+            "HumanoidStateID": "verified",
+            "IsWalking": "verified",
+            "Jump": "verified",
+            "JumpHeight": "verified",
+            "JumpPower": "verified",
+            "MaxHealth": "verified",
+            "MaxSlopeAngle": "verified",
+            "MoveDirection": "verified",
+            "MoveToPart": "verified",
+            "MoveToPoint": "verified",
+            "NameDisplayDistance": "verified",
+            "NameOcclusion": "verified",
+            "PlatformStand": "verified",
+            "RequiresNeck": "verified",
+            "RigType": "verified",
+            "SeatPart": "verified",
+            "Sit": "verified",
+            "TargetPoint": "verified",
+            "UseJumpPower": "verified",
+            "WalkSpeed": "verified",
+            "WalkSpeedCheck": "verified",
+            "WalkTimer": "verified",
+            "WalkToPoint": "verified",
+            "Walkspeed": "verified",
+            "WalkspeedCheck": "verified"
+        },
+        "InputObject": {
+            "MousePosition": "verified"
+        },
+        "Instance": {
+            "AttributeContainer": "unverified",
+            "AttributeList": "verified",
+            "AttributeToNext": "stub",
+            "AttributeToValue": "verified",
+            "ChildrenEnd": "verified",
+            "ChildrenStart": "verified",
+            "ChildrenStride": "unverified",
+            "ClassBase": "verified",
+            "ClassDescriptor": "verified",
+            "ClassName": "verified",
+            "ComponentMap": "derived",
+            "Name": "verified",
+            "NameContainer": "verified",
+            "Parent": "verified",
+            "This": "unverified"
+        },
+        "InstancedBinding": {
+            "Entity": "unverified",
+            "Part": "unverified",
+            "SpecialMeshVTableRva": "unverified",
+            "VTableRva": "unverified"
+        },
+        "InstancedEntity": {
+            "Bindings": "unverified",
+            "BindingsEnd": "unverified",
+            "MeshResource": "unverified",
+            "VTableRva": "unverified"
+        },
+        "IntValue": {
+            "Value": "verified"
+        },
+        "LRUHolder": {
+            "MemEnforcedLRUCache": "unverified"
+        },
+        "LRUNode": {
+            "AssetID": "unverified",
+            "CachedItem": "unverified",
+            "Next": "stub"
+        },
+        "Legacy": {
+            "FakeDataModelPointer": "derived",
+            "VisualEnginePointer": "derived"
+        },
+        "Lighting": {
+            "Ambient": "verified",
+            "Atmosphere": "derived",
+            "Brightness": "verified",
+            "ClockTime": "verified",
+            "ColorShift_Bottom": "derived",
+            "ColorShift_Top": "derived",
+            "EnvironmentDiffuseScale": "verified",
+            "EnvironmentSpecularScale": "verified",
+            "ExposureCompensation": "verified",
+            "FogColor": "verified",
+            "FogEnd": "verified",
+            "FogStart": "verified",
+            "GeographicLatitude": "derived",
+            "GlobalShadows": "verified",
+            "GradientBottom": "derived",
+            "GradientTop": "derived",
+            "LightColor": "verified",
+            "LightDirection": "unverified",
+            "MoonPosition": "derived",
+            "OutdoorAmbient": "verified",
+            "ShadowSoftness": "verified",
+            "Sky": "derived",
+            "Source": "unverified",
+            "SunPosition": "derived"
+        },
+        "LightingParameters": {
+            "GeographicLatitude": "derived",
+            "LightColor": "verified",
+            "LightDirection": "unverified",
+            "SkyAmbient": "unverified",
+            "SkyAmbient2": "unverified",
+            "Source": "unverified",
+            "TrueMoonPosition": "unverified",
+            "TrueSunPosition": "unverified"
+        },
+        "LocalScript": {
+            "ByteCode": "unverified",
+            "Bytecode": "derived",
+            "GUID": "unverified",
+            "Hash": "unverified"
+        },
+        "LuaVM": {
+            "SetGC": "unverified",
+            "collectgarbage": "verified"
+        },
+        "Luau": {
+            "BoolType": "unverified",
+            "NodeKey": "unverified",
+            "NodeKeyTag": "unverified",
+            "NodeSize": "unverified",
+            "NumberType": "unverified",
+            "StringType": "unverified",
+            "TStringData": "unverified",
+            "TStringHash": "unverified",
+            "TStringLen": "unverified",
+            "TStringTag": "stub",
+            "TValueTag": "unverified",
+            "TableLsizenode": "unverified",
+            "TableNode": "unverified",
+            "TableTag": "stub",
+            "TableType": "unverified"
+        },
+        "MaterialColors": {
+            "Asphalt": "unverified",
+            "Basalt": "unverified",
+            "Brick": "unverified",
+            "Cobblestone": "unverified",
+            "Concrete": "unverified",
+            "CrackedLava": "unverified",
+            "Glacier": "unverified",
+            "Grass": "unverified",
+            "Ground": "unverified",
+            "Ice": "unverified",
+            "LeafyGrass": "unverified",
+            "Limestone": "unverified",
+            "Mud": "unverified",
+            "Pavement": "unverified",
+            "Rock": "unverified",
+            "Salt": "unverified",
+            "Sand": "unverified",
+            "Sandstone": "unverified",
+            "Slate": "unverified",
+            "Snow": "unverified",
+            "WoodPlanks": "unverified"
+        },
+        "MaterialLayer": {
+            "ColorData": "unverified",
+            "FillModeByte": "unverified",
+            "Flags2": "unverified",
+            "MatFlags": "unverified",
+            "Param": "unverified",
+            "Stride": "unverified"
+        },
+        "MemEnforcedLRUCache": {
+            "Head": "unverified"
+        },
+        "MeshContentProvider": {
+            "LRUHolder": "unverified"
+        },
+        "MeshPart": {
+            "MeshContent": "verified",
+            "MeshId": "verified",
+            "Texture": "verified",
+            "TextureId": "verified"
+        },
+        "MeshResource": {
+            "RangeStride": "unverified",
+            "Ranges": "unverified",
+            "VTableRva": "unverified"
+        },
+        "Misc": {
+            "Adornee": "unverified",
+            "AnimationId": "derived",
+            "StringLength": "unverified",
+            "Value": "verified"
+        },
+        "Model": {
+            "PrimaryPart": "verified",
+            "Scale": "unverified"
+        },
+        "ModuleScript": {
+            "ByteCode": "unverified",
+            "Bytecode": "derived",
+            "GUID": "unverified",
+            "Hash": "derived",
+            "IsCoreScript": "stub"
+        },
+        "MouseService": {
+            "InputObject": "verified",
+            "InputObject2": "verified",
+            "MousePosition": "verified",
+            "SensitivityPointer": "unverified"
+        },
+        "NumberValue": {
+            "Value": "verified"
+        },
+        "ParticleEmitter": {
+            "Acceleration": "unverified",
+            "Brightness": "unverified",
+            "Drag": "unverified",
+            "Lifetime": "unverified",
+            "LightEmission": "unverified",
+            "LightInfluence": "unverified",
+            "Rate": "unverified",
+            "RotSpeed": "unverified",
+            "Rotation": "unverified",
+            "Speed": "unverified",
+            "SpreadAngle": "unverified",
+            "Texture": "unverified",
+            "TimeScale": "unverified",
+            "VelocityInheritance": "unverified",
+            "ZOffset": "unverified"
+        },
+        "Player": {
+            "AccountAge": "verified",
+            "CameraMode": "verified",
+            "Character": "verified",
+            "Country": "unverified",
+            "DisplayName": "verified",
+            "HealthDisplayDistance": "verified",
+            "LocalPlayer": "verified",
+            "LocaleId": "verified",
+            "MaxZoomDistance": "verified",
+            "MinZoomDistance": "verified",
+            "ModelInstance": "verified",
+            "Mouse": "verified",
+            "NameDisplayDistance": "verified",
+            "Team": "verified",
+            "TeamColor": "verified",
+            "UserId": "verified"
+        },
+        "PlayerConfigurer": {
+            "Pointer": "stub"
+        },
+        "PlayerMouse": {
+            "Icon": "unverified",
+            "Workspace": "unverified"
+        },
+        "Players": {
+            "LocalPlayer": "verified"
+        },
+        "Primitive": {
+            "AssemblyAngularVelocity": "verified",
+            "AssemblyLinearVelocity": "verified",
+            "CFrame": "verified",
+            "Flags": "verified",
+            "Material": "verified",
+            "Orientation": "verified",
+            "Owner": "verified",
+            "Position": "verified",
+            "PrimitiveFlags": "verified",
+            "Rotation": "verified",
+            "Size": "verified",
+            "Validate": "verified"
+        },
+        "PrimitiveFlags": {
+            "Anchored": "verified",
+            "CanCollide": "verified",
+            "CanQuery": "verified",
+            "CanTouch": "verified"
+        },
+        "Proto": {
+            "source": "unverified"
+        },
+        "ProximityPrompt": {
+            "ActionText": "unverified",
+            "Enabled": "unverified",
+            "GamepadKeyCode": "unverified",
+            "HoldDuration": "unverified",
+            "KeyCode": "derived",
+            "KeyboardKeyCode": "unverified",
+            "MaxActivationDistance": "unverified",
+            "ObjectText": "unverified",
+            "RequiresLineOfSight": "unverified"
+        },
+        "Raycast": {
+            "RaycastBoundDesc": "unverified",
+            "RaycastBoundFn": "unverified",
+            "RaycastBoundFnRva": "verified",
+            "RaycastDescriptorRva": "unverified"
+        },
+        "RenderJob": {
+            "FakeDataModel": "unverified",
+            "RealDataModel": "unverified",
+            "RenderView": "unverified"
+        },
+        "RenderView": {
+            "DeviceD3D11": "unverified",
+            "LightingValid": "unverified",
+            "SkyValid": "derived",
+            "SkyboxValid": "unverified",
+            "VisualEngine": "unverified"
+        },
+        "RunService": {
+            "HeartbeatFPS": "unverified",
+            "HeartbeatTask": "unverified"
+        },
+        "Script": {
+            "ByteCode": "unverified",
+            "Bytecode": "derived",
+            "GUID": "unverified",
+            "Hash": "unverified"
+        },
+        "ScriptContext": {
+            "RequireBypass": "stub"
+        },
+        "Seat": {
+            "Occupant": "derived"
+        },
+        "Sky": {
+            "DrawAdv": "verified",
+            "DrawCube": "verified",
+            "MoonAngularSize": "unverified",
+            "MoonTextureId": "unverified",
+            "ShaderSetup": "verified",
+            "SkyboxBk": "unverified",
+            "SkyboxDn": "unverified",
+            "SkyboxFt": "unverified",
+            "SkyboxLf": "unverified",
+            "SkyboxOrientation": "unverified",
+            "SkyboxRt": "unverified",
+            "SkyboxUp": "unverified",
+            "StarCount": "unverified",
+            "SunAngularSize": "unverified",
+            "SunTextureId": "unverified"
+        },
+        "Sound": {
+            "IsPlaying": "unverified",
+            "Looped": "unverified",
+            "PlaybackSpeed": "unverified",
+            "RollOffMaxDistance": "unverified",
+            "RollOffMinDistance": "unverified",
+            "SoundGroup": "unverified",
+            "SoundId": "unverified",
+            "Volume": "unverified"
+        },
+        "SpawnLocation": {
+            "AllowTeamChangeOnTouch": "unverified",
+            "Enabled": "unverified",
+            "Neutral": "unverified"
+        },
+        "SpecialMesh": {
+            "MeshId": "verified",
+            "Offset": "unverified",
+            "Scale": "verified",
+            "TextureId": "unverified"
+        },
+        "StatsItem": {
+            "Value": "unverified"
+        },
+        "SunRaysEffect": {
+            "Enabled": "unverified",
+            "Intensity": "unverified",
+            "Spread": "unverified"
+        },
+        "SurfaceAppearance": {
+            "AlphaMode": "unverified",
+            "Color": "unverified",
+            "ColorMap": "unverified",
+            "EmissiveMaskContent": "unverified",
+            "EmissiveStrength": "unverified",
+            "EmissiveTint": "unverified",
+            "MetalnessMap": "unverified",
+            "NormalMap": "unverified",
+            "RoughnessMap": "unverified"
+        },
+        "TString": {
+            "data": "unverified",
+            "hash": "unverified",
+            "len": "unverified"
+        },
+        "TaskScheduler": {
+            "JobEnd": "unverified",
+            "JobName": "unverified",
+            "JobStart": "unverified",
+            "MaxFPS": "unverified",
+            "MaxFps": "unverified",
+            "Pointer": "unverified"
+        },
+        "Team": {
+            "BrickColor": "derived",
+            "TeamColor": "unverified"
+        },
+        "TechniqueArray": {
+            "BeginOffset": "stub",
+            "EndOffset": "unverified",
+            "EntryStride": "unverified"
+        },
+        "Terrain": {
+            "GrassLength": "unverified",
+            "MaterialColors": "unverified",
+            "WaterColor": "unverified",
+            "WaterReflectance": "unverified",
+            "WaterTransparency": "unverified",
+            "WaterWaveSize": "unverified",
+            "WaterWaveSpeed": "unverified"
+        },
+        "TextButton": {
+            "AutoButtonColor": "unverified",
+            "ContentText": "unverified",
+            "Font": "derived",
+            "LineHeight": "derived",
+            "LocalizedText": "unverified",
+            "MaxVisibleGraphemes": "derived",
+            "Modal": "unverified",
+            "RichText": "derived",
+            "Selected": "unverified",
+            "Text": "derived",
+            "TextColor3": "derived",
+            "TextDirection": "derived",
+            "TextScaled": "derived",
+            "TextSize": "derived",
+            "TextStrokeColor3": "derived",
+            "TextStrokeTransparency": "derived",
+            "TextTransparency": "derived",
+            "TextTruncate": "derived",
+            "TextWrapped": "derived",
+            "TextXAlignment": "derived",
+            "TextYAlignment": "derived"
+        },
+        "TextLabel": {
+            "ContentText": "derived",
+            "Font": "derived",
+            "LineHeight": "derived",
+            "LocalizedText": "derived",
+            "MaxVisibleGraphemes": "derived",
+            "RichText": "derived",
+            "Text": "verified",
+            "TextColor3": "derived",
+            "TextDirection": "derived",
+            "TextScaled": "derived",
+            "TextSize": "derived",
+            "TextStrokeColor3": "derived",
+            "TextStrokeTransparency": "derived",
+            "TextTransparency": "derived",
+            "TextTruncate": "derived",
+            "TextWrapped": "derived",
+            "TextXAlignment": "derived",
+            "TextYAlignment": "derived"
+        },
+        "Textures": {
+            "Decal_Texture": "derived",
+            "Texture_Texture": "derived"
+        },
+        "Tool": {
+            "CanBeDropped": "unverified",
+            "Enabled": "unverified",
+            "Grip": "unverified",
+            "GripForward": "unverified",
+            "GripPos": "unverified",
+            "GripRight": "unverified",
+            "GripUp": "unverified",
+            "ManualActivationOnly": "unverified",
+            "RequiresHandle": "unverified",
+            "TextureId": "unverified",
+            "Tooltip": "derived"
+        },
+        "UnionOperation": {
+            "AssetId": "unverified"
+        },
+        "UserInputService": {
+            "WindowInputState": "unverified"
+        },
+        "Value": {
+            "Value": "verified"
+        },
+        "VehicleSeat": {
+            "MaxSpeed": "unverified",
+            "Occupant": "derived",
+            "SteerFloat": "unverified",
+            "ThrottleFloat": "unverified",
+            "Torque": "unverified",
+            "TurnSpeed": "unverified"
+        },
+        "VisualEngine": {
+            "Dimensions": "verified",
+            "FakeDataModel": "unverified",
+            "Pointer": "verified",
+            "RenderView": "verified",
+            "ViewMatrix": "verified"
+        },
+        "Weld": {
+            "Part0": "unverified",
+            "Part1": "unverified"
+        },
+        "WeldConstraint": {
+            "Part0": "unverified",
+            "Part1": "unverified"
+        },
+        "WindowInputState": {
+            "CapsLock": "unverified",
+            "CurrentTextBox": "unverified"
+        },
+        "Workspace": {
+            "CurrentCamera": "verified",
+            "DistributedGameTime": "derived",
+            "ReadOnlyGravity": "derived",
+            "World": "verified"
+        },
+        "World": {
+            "FallenPartsDestroyHeight": "unverified",
+            "Gravity": "unverified",
+            "Primitives": "unverified",
+            "WorldSteps": "unverified",
+            "worldStepsPerSec": "unverified"
+        },
+        "WorldRoot": {
+            "RaycastBoundDesc": "unverified",
+            "RaycastBoundFn": "unverified",
+            "RaycastBoundFnRva": "verified",
+            "RaycastDescriptorRva": "unverified"
+        },
+        "global_State": {
+            "mainthread": "unverified"
+        },
+        "lua_Page": {
+            "blockSize": "unverified",
+            "data": "unverified",
+            "listnext": "unverified",
+            "pageSize": "unverified"
+        },
+        "lua_State": {
+            "base": "unverified",
+            "ci": "unverified",
+            "global": "unverified",
+            "top": "unverified"
+        },
+        "skyesp": {
+            "SkyEntry": "derived",
+            "SkyLoaded": "derived",
+            "VisualEngineToRenderView": "derived"
+        }
+    }
+}
