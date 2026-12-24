@@ -2,12 +2,12 @@
 /* ============================================================
 /*  Dumped With     : PigeonDumper
 /*  Roblox Version  : version-c1f9d027352b4852
-/*  Dumped At       : 21:25 23/12/2026
-/*  Time To Dump    : 12.89s
-/*  Total Offsets   : 635
-/*  Verified        : 173
-/*  Derived         : 101
-/*  Unverified      : 347
+/*  Dumped At       : 00:19 24/12/2026
+/*  Time To Dump    : 14.03s
+/*  Total Offsets   : 595
+/*  Verified        : 172
+/*  Derived         : 102
+/*  Unverified      : 307
 /*  Incorrect       : 0
 /*  Stub            : 14
 /* ============================================================
@@ -24,7 +24,7 @@ namespace Offsets {
         inline constexpr uintptr_t IsPlaying = 0xcd; // unverified
         inline constexpr uintptr_t Looped = 0xcd; // unverified
         inline constexpr uintptr_t Speed = 0xbc; // verified
-        inline constexpr uintptr_t TimePosition = 0x80; // unverified
+        inline constexpr uintptr_t TimePosition = 0xc0; // verified
     }
 
     namespace Animator {
@@ -68,7 +68,7 @@ namespace Offsets {
         inline constexpr uintptr_t Massless = 0x122; // derived
         inline constexpr uintptr_t Primitive = 0x178; // verified
         inline constexpr uintptr_t Reflectance = 0xf4; // derived
-        inline constexpr uintptr_t Shape = 0x1b8; // derived
+        inline constexpr uintptr_t Shape = 0x1b8; // verified
         inline constexpr uintptr_t Transparency = 0x118; // verified
     }
 
@@ -106,7 +106,7 @@ namespace Offsets {
     }
 
     namespace CachedItem {
-        inline constexpr uintptr_t FileMeshData = 0x48; // unverified
+        inline constexpr uintptr_t FileMeshData = 0x30; // unverified
     }
 
     namespace Camera {
@@ -119,30 +119,23 @@ namespace Offsets {
         inline constexpr uintptr_t Position = 0xe4; // verified
         inline constexpr uintptr_t Rotation = 0xc0; // verified
         inline constexpr uintptr_t Viewport = 0x284; // verified
-        inline constexpr uintptr_t ViewportInt16 = 0x284; // verified
+        inline constexpr uintptr_t ViewportInt16 = 0x28c; // verified
         inline constexpr uintptr_t ViewportSize = 0x2c4; // verified
     }
 
     namespace CharacterMesh {
-        inline constexpr uintptr_t BaseTextureId = 0xb0; // derived
         inline constexpr uintptr_t BodyPart = 0x130; // verified
         inline constexpr uintptr_t MeshId = 0xe0; // verified
-        inline constexpr uintptr_t OverlayTextureId = 0x110; // derived
     }
 
     namespace ClickDetector {
         inline constexpr uintptr_t MaxActivationDistance = 0x90; // unverified
-        inline constexpr uintptr_t MouseIcon = 0x68; // derived
+        inline constexpr uintptr_t MouseIcon = 0xb0; // derived
     }
 
     namespace Closure {
         inline constexpr uintptr_t isC = 0x4; // unverified
         inline constexpr uintptr_t proto = 0x10; // unverified
-    }
-
-    namespace Clothing {
-        inline constexpr uintptr_t Color3 = 0x110; // unverified
-        inline constexpr uintptr_t Template = 0xe8; // verified
     }
 
     namespace ColorCorrectionEffect {
@@ -164,7 +157,7 @@ namespace Offsets {
         inline constexpr uintptr_t GameLoaded = 0x5e8; // derived
         inline constexpr uintptr_t JobId = 0x108; // verified
         inline constexpr uintptr_t PlaceId = 0x1a8; // verified
-        inline constexpr uintptr_t PlaceVersion = 0x1c4; // verified
+        inline constexpr uintptr_t PlaceVersion = 0x3b4; // derived
         inline constexpr uintptr_t PrimitiveCount = 0x460; // derived
         inline constexpr uintptr_t ServerIP = 0x5d0; // verified
         inline constexpr uintptr_t ToRenderView1 = 0x1e0; // verified
@@ -173,16 +166,12 @@ namespace Offsets {
         inline constexpr uintptr_t Workspace = 0x168; // verified
     }
 
-    namespace Decal {
-        inline constexpr uintptr_t Transparency = 0x278; // derived
-    }
-
     namespace DepthOfFieldEffect {
-        inline constexpr uintptr_t Enabled = 0x98; // unverified
-        inline constexpr uintptr_t FarIntensity = 0x98; // unverified
-        inline constexpr uintptr_t FocusDistance = 0x9c; // unverified
-        inline constexpr uintptr_t InFocusRadius = 0xa0; // unverified
-        inline constexpr uintptr_t NearIntensity = 0xa4; // unverified
+        inline constexpr uintptr_t Enabled = 0x58; // unverified
+        inline constexpr uintptr_t FarIntensity = 0x58; // unverified
+        inline constexpr uintptr_t FocusDistance = 0x5c; // unverified
+        inline constexpr uintptr_t InFocusRadius = 0x60; // derived
+        inline constexpr uintptr_t NearIntensity = 0x64; // unverified
     }
 
     namespace DeviceD3D11Gfx {
@@ -198,17 +187,17 @@ namespace Offsets {
     }
 
     namespace DragDetector {
-        inline constexpr uintptr_t ActivatedCursorIcon = 0x300; // unverified
-        inline constexpr uintptr_t CursorIcon = 0x180; // derived
+        inline constexpr uintptr_t ActivatedCursorIcon = 0xb8; // derived
+        inline constexpr uintptr_t CursorIcon = 0xb8; // derived
         inline constexpr uintptr_t MaxActivationDistance = 0x90; // unverified
         inline constexpr uintptr_t MaxDragAngle = 0x1a8; // unverified
-        inline constexpr uintptr_t MaxDragTranslation = 0x174; // unverified
-        inline constexpr uintptr_t MaxForce = 0x1ac; // unverified
+        inline constexpr uintptr_t MaxDragTranslation = 0x1ac; // derived
+        inline constexpr uintptr_t MaxForce = 0x1ac; // derived
         inline constexpr uintptr_t MaxTorque = 0x1b0; // unverified
         inline constexpr uintptr_t MinDragAngle = 0x1b4; // unverified
-        inline constexpr uintptr_t MinDragTranslation = 0x180; // unverified
+        inline constexpr uintptr_t MinDragTranslation = 0x19c; // derived
         inline constexpr uintptr_t ReferenceInstance = 0xa8; // unverified
-        inline constexpr uintptr_t Responsiveness = 0x1c0; // unverified
+        inline constexpr uintptr_t Responsiveness = 0x1b8; // derived
     }
 
     namespace FFlagList {
@@ -290,7 +279,6 @@ namespace Offsets {
         inline constexpr uintptr_t FireServer = 0xa06eb0; // verified
         inline constexpr uintptr_t Print = 0x1da7660; // verified
         inline constexpr uintptr_t Raycast = 0xa806b0; // verified
-        inline constexpr uintptr_t SetParent = 0xa7abd0; // verified
         inline constexpr uintptr_t SetParentInternal = 0x1df9580; // verified
         inline constexpr uintptr_t Shapecast = 0xa81ed0; // verified
     }
@@ -315,23 +303,16 @@ namespace Offsets {
     namespace GuiObject {
         inline constexpr uintptr_t Active = 0x288; // derived
         inline constexpr uintptr_t AnchorPoint = 0x2f0; // derived
-        inline constexpr uintptr_t AutomaticSize = 0x2f8; // derived
         inline constexpr uintptr_t BackgroundColor3 = 0x2d8; // derived
         inline constexpr uintptr_t BackgroundTransparency = 0x2fc; // derived
-        inline constexpr uintptr_t BorderColor3 = 0x2e4; // derived
-        inline constexpr uintptr_t BorderMode = 0x300; // derived
-        inline constexpr uintptr_t BorderSizePixel = 0x304; // derived
-        inline constexpr uintptr_t ClipsDescendants = 0x278; // derived
         inline constexpr uintptr_t GuiState = 0x310; // derived
         inline constexpr uintptr_t Image = 0x670; // verified
         inline constexpr uintptr_t Interactable = 0x343; // derived
-        inline constexpr uintptr_t LayoutOrder = 0x314; // derived
         inline constexpr uintptr_t Position = 0x2a8; // derived
         inline constexpr uintptr_t RichText = 0xb25; // verified
         inline constexpr uintptr_t Rotation = 0x32c; // derived
         inline constexpr uintptr_t ScreenGui_Enabled = 0x19c; // verified
         inline constexpr uintptr_t Selectable = 0x280; // derived
-        inline constexpr uintptr_t SelectionOrder = 0x330; // derived
         inline constexpr uintptr_t Size = 0x2c8; // derived
         inline constexpr uintptr_t SizeConstraint = 0x338; // derived
         inline constexpr uintptr_t Text = 0x7d0; // verified
@@ -347,14 +328,14 @@ namespace Offsets {
         inline constexpr uintptr_t BreakJointsOnDeath = 0x1d0; // verified
         inline constexpr uintptr_t CameraOffset = 0x110; // verified
         inline constexpr uintptr_t DisplayDistanceType = 0x174; // verified
-        inline constexpr uintptr_t DisplayName = 0xa8; // verified
+        inline constexpr uintptr_t DisplayName = 0xa0; // verified
         inline constexpr uintptr_t EvaluateStateMachine = 0x1d1; // verified
         inline constexpr uintptr_t FloorMaterial = 0x178; // verified
         inline constexpr uintptr_t Health = 0x184; // verified
         inline constexpr uintptr_t HealthDisplayDistance = 0x17c; // verified
         inline constexpr uintptr_t HealthDisplayType = 0x180; // verified
         inline constexpr uintptr_t HipHeight = 0x188; // verified
-        inline constexpr uintptr_t HumanoidRootPart = 0x460; // verified
+        inline constexpr uintptr_t HumanoidRootPart = 0x5c0; // verified
         inline constexpr uintptr_t HumanoidState = 0x8a8; // verified
         inline constexpr uintptr_t HumanoidStateID = 0x20; // verified
         inline constexpr uintptr_t IsWalking = 0xa3e; // verified
@@ -376,11 +357,9 @@ namespace Offsets {
         inline constexpr uintptr_t TargetPoint = 0x140; // verified
         inline constexpr uintptr_t UseJumpPower = 0x1d9; // verified
         inline constexpr uintptr_t WalkSpeed = 0x1c8; // verified
-        inline constexpr uintptr_t WalkSpeedCheck = 0x39c; // verified
         inline constexpr uintptr_t WalkTimer = 0x3e8; // verified
         inline constexpr uintptr_t WalkToPoint = 0x158; // verified
         inline constexpr uintptr_t Walkspeed = 0x1c8; // verified
-        inline constexpr uintptr_t WalkspeedCheck = 0x39c; // verified
     }
 
     namespace InputObject {
@@ -429,7 +408,7 @@ namespace Offsets {
 
     namespace LRUNode {
         inline constexpr uintptr_t AssetID = 0x10; // unverified
-        inline constexpr uintptr_t CachedItem = 0x40; // unverified
+        inline constexpr uintptr_t CachedItem = 0x38; // unverified
         inline constexpr uintptr_t Next = 0x0; // stub
     }
 
@@ -443,15 +422,13 @@ namespace Offsets {
         inline constexpr uintptr_t Atmosphere = 0x1d0; // derived
         inline constexpr uintptr_t Brightness = 0x104; // verified
         inline constexpr uintptr_t ClockTime = 0xb0; // verified
-        inline constexpr uintptr_t ColorShift_Bottom = 0xd0; // derived
-        inline constexpr uintptr_t ColorShift_Top = 0xc4; // derived
         inline constexpr uintptr_t EnvironmentDiffuseScale = 0x108; // verified
         inline constexpr uintptr_t EnvironmentSpecularScale = 0x10c; // verified
         inline constexpr uintptr_t ExposureCompensation = 0x110; // verified
         inline constexpr uintptr_t FogColor = 0xdc; // verified
         inline constexpr uintptr_t FogEnd = 0x118; // verified
         inline constexpr uintptr_t FogStart = 0x11c; // verified
-        inline constexpr uintptr_t GeographicLatitude = 0x120; // derived
+        inline constexpr uintptr_t GeographicLatitude = 0x120; // verified
         inline constexpr uintptr_t GlobalShadows = 0x134; // verified
         inline constexpr uintptr_t GradientBottom = 0x180; // derived
         inline constexpr uintptr_t GradientTop = 0x140; // derived
@@ -460,13 +437,13 @@ namespace Offsets {
         inline constexpr uintptr_t MoonPosition = 0x168; // derived
         inline constexpr uintptr_t OutdoorAmbient = 0xe8; // verified
         inline constexpr uintptr_t ShadowSoftness = 0x12c; // verified
-        inline constexpr uintptr_t Sky = 0x1b8; // derived
+        inline constexpr uintptr_t Sky = 0x1b8; // verified
         inline constexpr uintptr_t Source = 0x118; // unverified
         inline constexpr uintptr_t SunPosition = 0x158; // derived
     }
 
     namespace LightingParameters {
-        inline constexpr uintptr_t GeographicLatitude = 0x120; // derived
+        inline constexpr uintptr_t GeographicLatitude = 0x120; // verified
         inline constexpr uintptr_t LightColor = 0x14c; // verified
         inline constexpr uintptr_t LightDirection = 0x158; // unverified
         inline constexpr uintptr_t SkyAmbient = 0x150; // unverified
@@ -550,8 +527,8 @@ namespace Offsets {
     namespace MeshPart {
         inline constexpr uintptr_t MeshContent = 0x310; // verified
         inline constexpr uintptr_t MeshId = 0x310; // verified
-        inline constexpr uintptr_t Texture = 0x340; // verified
-        inline constexpr uintptr_t TextureId = 0x340; // verified
+        inline constexpr uintptr_t Texture = 0x340; // derived
+        inline constexpr uintptr_t TextureId = 0x340; // derived
     }
 
     namespace MeshResource {
@@ -591,24 +568,6 @@ namespace Offsets {
         inline constexpr uintptr_t Value = 0xa0; // verified
     }
 
-    namespace ParticleEmitter {
-        inline constexpr uintptr_t Acceleration = 0x4e8; // unverified
-        inline constexpr uintptr_t Brightness = 0x544; // unverified
-        inline constexpr uintptr_t Drag = 0x548; // unverified
-        inline constexpr uintptr_t Lifetime = 0x50c; // unverified
-        inline constexpr uintptr_t LightEmission = 0x560; // unverified
-        inline constexpr uintptr_t LightInfluence = 0x564; // unverified
-        inline constexpr uintptr_t Rate = 0x570; // unverified
-        inline constexpr uintptr_t RotSpeed = 0x514; // unverified
-        inline constexpr uintptr_t Rotation = 0x51c; // unverified
-        inline constexpr uintptr_t Speed = 0x524; // unverified
-        inline constexpr uintptr_t SpreadAngle = 0x52c; // unverified
-        inline constexpr uintptr_t Texture = 0x488; // unverified
-        inline constexpr uintptr_t TimeScale = 0x584; // unverified
-        inline constexpr uintptr_t VelocityInheritance = 0x588; // unverified
-        inline constexpr uintptr_t ZOffset = 0x58c; // unverified
-    }
-
     namespace Player {
         inline constexpr uintptr_t AccountAge = 0x394; // verified
         inline constexpr uintptr_t CameraMode = 0x3a8; // verified
@@ -633,7 +592,7 @@ namespace Offsets {
     }
 
     namespace PlayerMouse {
-        inline constexpr uintptr_t Icon = 0xa0; // unverified
+        inline constexpr uintptr_t Icon = 0xc3; // unverified
         inline constexpr uintptr_t Workspace = 0x138; // unverified
     }
 
@@ -673,7 +632,6 @@ namespace Offsets {
         inline constexpr uintptr_t GamepadKeyCode = 0xe4; // unverified
         inline constexpr uintptr_t HoldDuration = 0xe8; // unverified
         inline constexpr uintptr_t KeyCode = 0x12c; // derived
-        inline constexpr uintptr_t KeyboardKeyCode = 0xec; // unverified
         inline constexpr uintptr_t MaxActivationDistance = 0xf0; // unverified
         inline constexpr uintptr_t ObjectText = 0x68; // unverified
         inline constexpr uintptr_t RequiresLineOfSight = 0xff; // unverified
@@ -725,17 +683,16 @@ namespace Offsets {
         inline constexpr uintptr_t DrawCube = 0x416e5e0; // verified
         inline constexpr uintptr_t MoonAngularSize = 0x22c; // unverified
         inline constexpr uintptr_t MoonTextureId = 0xa0; // unverified
-        inline constexpr uintptr_t ShaderSetup = 0x431f6f0; // verified
         inline constexpr uintptr_t SkyboxBk = 0xd0; // unverified
         inline constexpr uintptr_t SkyboxDn = 0x100; // unverified
         inline constexpr uintptr_t SkyboxFt = 0x130; // unverified
         inline constexpr uintptr_t SkyboxLf = 0x160; // unverified
         inline constexpr uintptr_t SkyboxOrientation = 0x228; // unverified
-        inline constexpr uintptr_t SkyboxRt = 0x190; // unverified
-        inline constexpr uintptr_t SkyboxUp = 0x1c0; // unverified
+        inline constexpr uintptr_t SkyboxRt = 0x1a0; // derived
+        inline constexpr uintptr_t SkyboxUp = 0x1d0; // derived
         inline constexpr uintptr_t StarCount = 0x230; // unverified
         inline constexpr uintptr_t SunAngularSize = 0x234; // unverified
-        inline constexpr uintptr_t SunTextureId = 0x1f0; // unverified
+        inline constexpr uintptr_t SunTextureId = 0x200; // derived
     }
 
     namespace Sound {
@@ -751,8 +708,6 @@ namespace Offsets {
 
     namespace SpawnLocation {
         inline constexpr uintptr_t AllowTeamChangeOnTouch = 0x1c8; // unverified
-        inline constexpr uintptr_t Enabled = 0xb9; // unverified
-        inline constexpr uintptr_t Neutral = 0x1ca; // unverified
     }
 
     namespace SpecialMesh {
@@ -775,13 +730,9 @@ namespace Offsets {
     namespace SurfaceAppearance {
         inline constexpr uintptr_t AlphaMode = 0x1d8; // unverified
         inline constexpr uintptr_t Color = 0x9c; // unverified
-        inline constexpr uintptr_t ColorMap = 0xb8; // unverified
-        inline constexpr uintptr_t EmissiveMaskContent = 0xd0; // unverified
-        inline constexpr uintptr_t EmissiveStrength = 0x1dc; // unverified
-        inline constexpr uintptr_t EmissiveTint = 0x1d4; // unverified
-        inline constexpr uintptr_t MetalnessMap = 0x3d0; // unverified
-        inline constexpr uintptr_t NormalMap = 0x148; // unverified
-        inline constexpr uintptr_t RoughnessMap = 0x178; // unverified
+        inline constexpr uintptr_t EmissiveMaskContent = 0x38; // unverified
+        inline constexpr uintptr_t EmissiveStrength = 0x1dc; // derived
+        inline constexpr uintptr_t EmissiveTint = 0x1cc; // derived
     }
 
     namespace TString {
@@ -813,7 +764,7 @@ namespace Offsets {
     namespace Terrain {
         inline constexpr uintptr_t GrassLength = 0x218; // unverified
         inline constexpr uintptr_t MaterialColors = 0x600; // unverified
-        inline constexpr uintptr_t WaterColor = 0x210; // unverified
+        inline constexpr uintptr_t WaterColor = 0x208; // unverified
         inline constexpr uintptr_t WaterReflectance = 0x220; // unverified
         inline constexpr uintptr_t WaterTransparency = 0x224; // unverified
         inline constexpr uintptr_t WaterWaveSize = 0x228; // unverified
@@ -866,26 +817,25 @@ namespace Offsets {
     }
 
     namespace Textures {
-        inline constexpr uintptr_t Decal_Texture = 0x1c8; // derived
-        inline constexpr uintptr_t Texture_Texture = 0x1c8; // derived
+        inline constexpr uintptr_t Decal_Texture = 0x1c8; // verified
+        inline constexpr uintptr_t Texture_Texture = 0x1c8; // verified
     }
 
     namespace Tool {
         inline constexpr uintptr_t CanBeDropped = 0x4b0; // unverified
         inline constexpr uintptr_t Enabled = 0x4b1; // unverified
-        inline constexpr uintptr_t Grip = 0x480; // unverified
-        inline constexpr uintptr_t GripForward = 0x480; // unverified
-        inline constexpr uintptr_t GripPos = 0x460; // unverified
-        inline constexpr uintptr_t GripRight = 0x464; // unverified
-        inline constexpr uintptr_t GripUp = 0x467; // unverified
+        inline constexpr uintptr_t Grip = 0x28; // unverified
+        inline constexpr uintptr_t GripForward = 0x48; // derived
+        inline constexpr uintptr_t GripPos = 0x54; // derived
+        inline constexpr uintptr_t GripRight = 0x30; // derived
+        inline constexpr uintptr_t GripUp = 0x3c; // derived
         inline constexpr uintptr_t ManualActivationOnly = 0x4b2; // unverified
         inline constexpr uintptr_t RequiresHandle = 0x4b3; // unverified
-        inline constexpr uintptr_t TextureId = 0x60; // unverified
-        inline constexpr uintptr_t Tooltip = 0x468; // derived
+        inline constexpr uintptr_t Tooltip = 0x10; // derived
     }
 
     namespace UnionOperation {
-        inline constexpr uintptr_t AssetId = 0x300; // unverified
+        inline constexpr uintptr_t AssetId = 0xa0; // unverified
     }
 
     namespace UserInputService {
@@ -906,7 +856,7 @@ namespace Offsets {
     }
 
     namespace VisualEngine {
-        inline constexpr uintptr_t Dimensions = 0xb10; // verified
+        inline constexpr uintptr_t Dimensions = 0x1810; // verified
         inline constexpr uintptr_t FakeDataModel = 0xaf0; // unverified
         inline constexpr uintptr_t Pointer = 0x8e87878; // verified
         inline constexpr uintptr_t RenderView = 0xc50; // verified
@@ -930,7 +880,7 @@ namespace Offsets {
 
     namespace Workspace {
         inline constexpr uintptr_t CurrentCamera = 0x4d0; // verified
-        inline constexpr uintptr_t DistributedGameTime = 0xb0; // derived
+        inline constexpr uintptr_t DistributedGameTime = 0x3f0; // derived
         inline constexpr uintptr_t ReadOnlyGravity = 0xa28; // derived
         inline constexpr uintptr_t World = 0x430; // verified
     }
@@ -969,6 +919,7 @@ namespace Offsets {
     }
 
     namespace skyesp {
+        inline constexpr uintptr_t LightingSky = 0x1b8; // derived
         inline constexpr uintptr_t SkyEntry = 0x278; // derived
         inline constexpr uintptr_t SkyLoaded = 0x28d; // derived
         inline constexpr uintptr_t VisualEngineToRenderView = 0xc50; // derived
