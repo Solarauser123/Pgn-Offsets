@@ -2,12 +2,12 @@
     "Source": "PigeonDumper",
     "Roblox Version": "version-c1f9d027352b4852",
     "Dumped With": "PigeonDumper",
-    "Dumped At": "00:19 24/12/2026",
-    "Time To Dump": "14.03s",
-    "Total Offsets": 595,
-    "Verified": 172,
-    "Derived": 102,
-    "Unverified": 307,
+    "Dumped At": "00:22 24/12/2026",
+    "Time To Dump": "16.22s",
+    "Total Offsets": 603,
+    "Verified": 171,
+    "Derived": 101,
+    "Unverified": 317,
     "Incorrect": 0,
     "Stub": 14,
     "Offsets": {
@@ -51,7 +51,7 @@
             "ClusterNode": 384,
             "Color3": 284,
             "LocalTransparencyModifier": 160,
-            "Locked": 209,
+            "Locked": 289,
             "Massless": 290,
             "Primitive": 376,
             "Reflectance": 244,
@@ -88,7 +88,7 @@
             "Size": 40
         },
         "CachedItem": {
-            "FileMeshData": 48
+            "FileMeshData": 72
         },
         "Camera": {
             "CFrame": 192,
@@ -100,12 +100,14 @@
             "Position": 228,
             "Rotation": 192,
             "Viewport": 644,
-            "ViewportInt16": 652,
+            "ViewportInt16": 644,
             "ViewportSize": 708
         },
         "CharacterMesh": {
+            "BaseTextureId": 104,
             "BodyPart": 304,
-            "MeshId": 224
+            "MeshId": 224,
+            "OverlayTextureId": 296
         },
         "ClickDetector": {
             "MaxActivationDistance": 144,
@@ -114,6 +116,10 @@
         "Closure": {
             "isC": 4,
             "proto": 16
+        },
+        "Clothing": {
+            "Color3": 264,
+            "Template": 232
         },
         "ColorCorrectionEffect": {
             "Brightness": 220,
@@ -264,8 +270,10 @@
         "GuiObject": {
             "Active": 648,
             "AnchorPoint": 752,
+            "AutomaticSize": 760,
             "BackgroundColor3": 728,
             "BackgroundTransparency": 764,
+            "BorderMode": 768,
             "GuiState": 784,
             "Image": 1648,
             "Interactable": 835,
@@ -274,6 +282,7 @@
             "Rotation": 812,
             "ScreenGui_Enabled": 412,
             "Selectable": 640,
+            "SelectionOrder": 816,
             "Size": 712,
             "SizeConstraint": 824,
             "Text": 2000,
@@ -317,9 +326,11 @@
             "TargetPoint": 320,
             "UseJumpPower": 473,
             "WalkSpeed": 456,
+            "WalkSpeedCheck": 924,
             "WalkTimer": 1000,
             "WalkToPoint": 344,
-            "Walkspeed": 456
+            "Walkspeed": 456,
+            "WalkspeedCheck": 924
         },
         "InputObject": {
             "MousePosition": 188
@@ -361,7 +372,7 @@
         },
         "LRUNode": {
             "AssetID": 16,
-            "CachedItem": 56,
+            "CachedItem": 64,
             "Next": 0
         },
         "Legacy": {
@@ -409,8 +420,7 @@
             "Hash": 392
         },
         "LuaVM": {
-            "SetGC": 8,
-            "collectgarbage": 35267328
+            "SetGC": 8
         },
         "Luau": {
             "BoolType": 1,
@@ -625,12 +635,16 @@
             "Volume": 272
         },
         "SpawnLocation": {
-            "AllowTeamChangeOnTouch": 456
+            "AllowTeamChangeOnTouch": 456,
+            "Enabled": 372,
+            "ForcefieldDuration": 448,
+            "Neutral": 458,
+            "TeamColor": 468
         },
         "SpecialMesh": {
             "MeshId": 784,
             "Offset": 96,
-            "Scale": 172,
+            "Scale": 108,
             "TextureId": 144
         },
         "StatsItem": {
@@ -682,7 +696,7 @@
         "TextButton": {
             "AutoButtonColor": 668,
             "ContentText": 8,
-            "Font": 2624,
+            "Font": 3272,
             "LineHeight": 2816,
             "LocalizedText": 608,
             "MaxVisibleGraphemes": 2820,
@@ -696,11 +710,11 @@
             "TextSize": 2828,
             "TextStrokeColor3": 2804,
             "TextStrokeTransparency": 2832,
-            "TextTransparency": 2836,
-            "TextTruncate": 2840,
-            "TextWrapped": 2856,
-            "TextXAlignment": 2844,
-            "TextYAlignment": 2848
+            "TextTransparency": 3476,
+            "TextTruncate": 3480,
+            "TextWrapped": 3496,
+            "TextXAlignment": 3484,
+            "TextYAlignment": 3488
         },
         "TextLabel": {
             "ContentText": 8,
@@ -716,15 +730,11 @@
             "TextSize": 2828,
             "TextStrokeColor3": 2804,
             "TextStrokeTransparency": 2832,
-            "TextTransparency": 2836,
-            "TextTruncate": 2840,
-            "TextWrapped": 2856,
-            "TextXAlignment": 2844,
-            "TextYAlignment": 2848
+            "TextTransparency": 2836
         },
         "Textures": {
-            "Decal_Texture": 456,
-            "Texture_Texture": 456
+            "Decal_Texture": 352,
+            "Texture_Texture": 352
         },
         "Tool": {
             "CanBeDropped": 1200,
@@ -756,7 +766,7 @@
             "TurnSpeed": 536
         },
         "VisualEngine": {
-            "Dimensions": 6160,
+            "Dimensions": 2832,
             "FakeDataModel": 2800,
             "Pointer": 149452920,
             "RenderView": 3152,
@@ -860,8 +870,8 @@
             "Massless": "derived",
             "Primitive": "verified",
             "Reflectance": "derived",
-            "Shape": "verified",
-            "Transparency": "verified"
+            "Shape": "derived",
+            "Transparency": "derived"
         },
         "Beam": {
             "Attachment0": "unverified",
@@ -909,8 +919,10 @@
             "ViewportSize": "verified"
         },
         "CharacterMesh": {
+            "BaseTextureId": "unverified",
             "BodyPart": "verified",
-            "MeshId": "verified"
+            "MeshId": "verified",
+            "OverlayTextureId": "derived"
         },
         "ClickDetector": {
             "MaxActivationDistance": "unverified",
@@ -919,6 +931,10 @@
         "Closure": {
             "isC": "unverified",
             "proto": "unverified"
+        },
+        "Clothing": {
+            "Color3": "unverified",
+            "Template": "verified"
         },
         "ColorCorrectionEffect": {
             "Brightness": "unverified",
@@ -1069,8 +1085,10 @@
         "GuiObject": {
             "Active": "derived",
             "AnchorPoint": "derived",
+            "AutomaticSize": "derived",
             "BackgroundColor3": "derived",
             "BackgroundTransparency": "derived",
+            "BorderMode": "derived",
             "GuiState": "derived",
             "Image": "verified",
             "Interactable": "derived",
@@ -1079,6 +1097,7 @@
             "Rotation": "derived",
             "ScreenGui_Enabled": "verified",
             "Selectable": "derived",
+            "SelectionOrder": "derived",
             "Size": "derived",
             "SizeConstraint": "derived",
             "Text": "verified",
@@ -1122,9 +1141,11 @@
             "TargetPoint": "verified",
             "UseJumpPower": "verified",
             "WalkSpeed": "verified",
+            "WalkSpeedCheck": "verified",
             "WalkTimer": "verified",
             "WalkToPoint": "verified",
-            "Walkspeed": "verified"
+            "Walkspeed": "verified",
+            "WalkspeedCheck": "verified"
         },
         "InputObject": {
             "MousePosition": "verified"
@@ -1214,8 +1235,7 @@
             "Hash": "unverified"
         },
         "LuaVM": {
-            "SetGC": "unverified",
-            "collectgarbage": "verified"
+            "SetGC": "unverified"
         },
         "Luau": {
             "BoolType": "unverified",
@@ -1274,8 +1294,8 @@
         "MeshPart": {
             "MeshContent": "verified",
             "MeshId": "verified",
-            "Texture": "derived",
-            "TextureId": "derived"
+            "Texture": "verified",
+            "TextureId": "verified"
         },
         "MeshResource": {
             "RangeStride": "unverified",
@@ -1430,12 +1450,16 @@
             "Volume": "unverified"
         },
         "SpawnLocation": {
-            "AllowTeamChangeOnTouch": "unverified"
+            "AllowTeamChangeOnTouch": "unverified",
+            "Enabled": "derived",
+            "ForcefieldDuration": "derived",
+            "Neutral": "unverified",
+            "TeamColor": "derived"
         },
         "SpecialMesh": {
             "MeshId": "verified",
             "Offset": "unverified",
-            "Scale": "verified",
+            "Scale": "unverified",
             "TextureId": "unverified"
         },
         "StatsItem": {
@@ -1487,7 +1511,7 @@
         "TextButton": {
             "AutoButtonColor": "unverified",
             "ContentText": "unverified",
-            "Font": "derived",
+            "Font": "unverified",
             "LineHeight": "derived",
             "LocalizedText": "unverified",
             "MaxVisibleGraphemes": "derived",
@@ -1501,11 +1525,11 @@
             "TextSize": "derived",
             "TextStrokeColor3": "derived",
             "TextStrokeTransparency": "derived",
-            "TextTransparency": "derived",
-            "TextTruncate": "derived",
-            "TextWrapped": "derived",
-            "TextXAlignment": "derived",
-            "TextYAlignment": "derived"
+            "TextTransparency": "unverified",
+            "TextTruncate": "unverified",
+            "TextWrapped": "unverified",
+            "TextXAlignment": "unverified",
+            "TextYAlignment": "unverified"
         },
         "TextLabel": {
             "ContentText": "derived",
@@ -1521,15 +1545,11 @@
             "TextSize": "derived",
             "TextStrokeColor3": "derived",
             "TextStrokeTransparency": "derived",
-            "TextTransparency": "derived",
-            "TextTruncate": "derived",
-            "TextWrapped": "derived",
-            "TextXAlignment": "derived",
-            "TextYAlignment": "derived"
+            "TextTransparency": "derived"
         },
         "Textures": {
-            "Decal_Texture": "verified",
-            "Texture_Texture": "verified"
+            "Decal_Texture": "derived",
+            "Texture_Texture": "derived"
         },
         "Tool": {
             "CanBeDropped": "unverified",
